@@ -1,0 +1,51 @@
+body{
+    background: color #fdf5e6;
+    background-image: url('ramadecafe.jpg'), url('ramadecafe2.jpg');
+    background-position: left center, right center;
+    background-repeat: repeat-y;
+    background-attachment: scroll;
+    background-size: 20% auto;
+    color: #4b2c20;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+h1{
+    font-size: 2.5rem;
+    border-bottom: 4px solid #d2691e;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+.tarjeta-cafe{
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    border-left: 8px solid #8b4513;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+.tarjeta-cafe:hover{
+    transform: translateY(-10px);
+    background-color: #fffaf0;
+    box-shadow: 0 15px 30px rgba(139,69,19,0.2)
+}
+.icono{
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+h3{
+    margin: 10px;
+    color: #d2691e;
+}
+p{
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
